@@ -1,0 +1,304 @@
+{
+  "ingredients": {
+    "sugar": {
+      "risk": "High",
+      "category": "Sugar",
+      "deduction": 20,
+      "reason": "High sugar intake increases obesity, diabetes, and dental decay risks."
+    },
+    "added sugar": {
+      "risk": "High",
+      "category": "Sugar",
+      "deduction": 20,
+      "reason": "Empty calories that spike blood glucose levels rapidly."
+    },
+    "invert sugar": {
+      "risk": "High",
+      "category": "Sugar",
+      "deduction": 15,
+      "reason": "Processed sugar syrup that rapidly spikes blood sugar."
+    },
+    "liquid glucose": {
+      "risk": "High",
+      "category": "Sugar",
+      "deduction": 15,
+      "reason": "Concentrated sugar syrup linked to metabolic risk when consumed in excess."
+    },
+    "high fructose corn syrup": {
+      "risk": "High",
+      "category": "Sugar",
+      "deduction": 20,
+      "reason": "Highly refined sweetener strongly linked to fatty liver and insulin resistance."
+    },
+    "maltodextrin": {
+      "risk": "Medium",
+      "category": "Sugar",
+      "deduction": 10,
+      "reason": "High glycemic index carbohydrate that spikes blood sugar faster than table sugar."
+    },
+    "dextrose": {
+      "risk": "Medium",
+      "category": "Sugar",
+      "deduction": 10,
+      "reason": "Simple sugar absorbed quickly into the bloodstream."
+    },
+    "palm oil": {
+      "risk": "Medium",
+      "category": "Saturated Fat",
+      "deduction": 10,
+      "reason": "High in saturated fat (~50%), which may increase LDL cholesterol."
+    },
+    "palmolein": {
+      "risk": "Medium",
+      "category": "Saturated Fat",
+      "deduction": 10,
+      "reason": "Liquid fraction of palm oil with high saturated fat content."
+    },
+    "refined palm oil": {
+      "risk": "Medium",
+      "category": "Saturated Fat",
+      "deduction": 10,
+      "reason": "Refined tropical oil containing high levels of saturated fatty acids."
+    },
+    "hydrogenated vegetable oil": {
+      "risk": "High",
+      "category": "Trans Fat",
+      "deduction": 20,
+      "reason": "Contains trans fats, which significantly elevate heart disease risks."
+    },
+    "vanaspati": {
+      "risk": "High",
+      "category": "Trans Fat",
+      "deduction": 20,
+      "reason": "Partially hydrogenated fat rich in trans fats, harmful to cardiovascular health."
+    },
+    "ins211": {
+      "risk": "High",
+      "category": "Preservative",
+      "deduction": 15,
+      "reason": "Sodium Benzoate: Synthetic preservative that may react with Vitamin C to form benzene."
+    },
+    "sodium benzoate": {
+      "risk": "High",
+      "category": "Preservative",
+      "deduction": 15,
+      "reason": "INS 211 preservative linked to hyperactivity in children and inflammation."
+    },
+    "ins202": {
+      "risk": "Medium",
+      "category": "Preservative",
+      "deduction": 10,
+      "reason": "Potassium Sorbate: Chemical preservative generally safe in small quantities, but can cause mild skin/gut irritation."
+    },
+    "potassium sorbate": {
+      "risk": "Medium",
+      "category": "Preservative",
+      "deduction": 10,
+      "reason": "INS 202 chemical preservative."
+    },
+    "ins224": {
+      "risk": "High",
+      "category": "Preservative",
+      "deduction": 15,
+      "reason": "Sodium Metabisulfite: Sulfite preservative that can trigger asthmatic reactions and allergic sensitivities."
+    },
+    "ins102": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Tartrazine: Synthetic yellow dye linked to hyperactivity in kids and allergic reactions."
+    },
+    "tartrazine": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "INS 102 artificial yellow color."
+    },
+    "ins110": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Sunset Yellow FCF: Synthetic orange color banned in parts of Europe."
+    },
+    "sunset yellow": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "INS 110 artificial color."
+    },
+    "ins122": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Carmoisine / Azorubine: Red synthetic dye restricted in multiple countries."
+    },
+    "ins124": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Ponceau 4R: Synthetic red dye associated with intolerance and hyperactivity."
+    },
+    "ins133": {
+      "risk": "Medium",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Brilliant Blue FCF: Synthetic blue colorant."
+    },
+    "artificial color": {
+      "risk": "High",
+      "category": "Artificial Color",
+      "deduction": 10,
+      "reason": "Synthetic color additives with no nutritional value."
+    },
+    "ins955": {
+      "risk": "High",
+      "category": "Sweetener",
+      "deduction": 15,
+      "reason": "Sucralose: Zero-calorie artificial sweetener that may negatively impact gut microbiome balance."
+    },
+    "sucralose": {
+      "risk": "High",
+      "category": "Sweetener",
+      "deduction": 15,
+      "reason": "INS 955 intense artificial sweetener."
+    },
+    "ins951": {
+      "risk": "High",
+      "category": "Sweetener",
+      "deduction": 15,
+      "reason": "Aspartame: Artificial sweetener associated with headaches and metabolic concerns in sensitive individuals."
+    },
+    "aspartame": {
+      "risk": "High",
+      "category": "Sweetener",
+      "deduction": 15,
+      "reason": "INS 951 artificial sweetener."
+    },
+    "ins950": {
+      "risk": "High",
+      "category": "Sweetener",
+      "deduction": 15,
+      "reason": "Acesulfame Potassium (Ace-K): Synthetic sweetener often blended with sucralose."
+    },
+    "ins621": {
+      "risk": "High",
+      "category": "Flavor Enhancer",
+      "deduction": 10,
+      "reason": "Monosodium Glutamate (MSG): Flavor enhancer that may cause headaches or flushing in sensitive consumers."
+    },
+    "msg": {
+      "risk": "High",
+      "category": "Flavor Enhancer",
+      "deduction": 10,
+      "reason": "Monosodium Glutamate flavor enhancer."
+    },
+    "monosodium glutamate": {
+      "risk": "High",
+      "category": "Flavor Enhancer",
+      "deduction": 10,
+      "reason": "INS 621 flavor enhancer."
+    },
+    "ins627": {
+      "risk": "Medium",
+      "category": "Flavor Enhancer",
+      "deduction": 5,
+      "reason": "Disodium Guanylate: Umami flavor enhancer often paired with MSG."
+    },
+    "ins631": {
+      "risk": "Medium",
+      "category": "Flavor Enhancer",
+      "deduction": 5,
+      "reason": "Disodium Inosinate: Flavor enhancer."
+    },
+    "high sodium": {
+      "risk": "High",
+      "category": "Sodium",
+      "deduction": 10,
+      "reason": "Excess sodium intake contributes to high blood pressure and hypertension."
+    },
+    "salt": {
+      "risk": "Low",
+      "category": "Sodium",
+      "deduction": 5,
+      "reason": "Common seasoning. High consumption should be avoided."
+    },
+    "ins330": {
+      "risk": "Safe",
+      "category": "Acidity Regulator",
+      "deduction": 0,
+      "reason": "Citric Acid: Safe, natural fruit acid used for tanginess and pH balance."
+    },
+    "citric acid": {
+      "risk": "Safe",
+      "category": "Acidity Regulator",
+      "deduction": 0,
+      "reason": "Common safe food acid."
+    },
+    "ins322": {
+      "risk": "Safe",
+      "category": "Emulsifier",
+      "deduction": 0,
+      "reason": "Lecithin: Natural emulsifier derived from soy or sunflower, helps blend water and fat."
+    },
+    "soy lecithin": {
+      "risk": "Safe",
+      "category": "Emulsifier",
+      "deduction": 0,
+      "reason": "Natural emulsifier."
+    },
+    "ins471": {
+      "risk": "Safe",
+      "category": "Emulsifier",
+      "deduction": 0,
+      "reason": "Mono- and diglycerides of fatty acids: Plant or animal derived emulsifier."
+    },
+    "ins500": {
+      "risk": "Safe",
+      "category": "Raising Agent",
+      "deduction": 0,
+      "reason": "Sodium Bicarbonate (Baking Soda): Safe raising agent."
+    },
+    "protein": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Essential macromolecule for muscle repair, satiety, and body tissue building."
+    },
+    "whey protein": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "High quality fast-digesting protein source."
+    },
+    "fiber": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Dietary fiber improves digestion, gut microbiome health, and blood sugar control."
+    },
+    "dietary fiber": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Promotes healthy digestion and gut motility."
+    },
+    "whole wheat": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Complex carbohydrate containing natural bran and fiber."
+    },
+    "oats": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Rich in beta-glucan soluble fiber good for heart health."
+    },
+    "almonds": {
+      "risk": "Good",
+      "category": "Nutrient",
+      "deduction": -5,
+      "reason": "Nutrient-dense nut rich in healthy fats, vitamin E, and protein."
+    }
+  }
+}
